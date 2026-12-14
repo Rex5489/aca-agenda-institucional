@@ -2,10 +2,13 @@ A.C.A. | AGENDA INSTITUCIONAL
 
 ARQUIVOS DO SITE
 - index.html: estrutura da aplicação
-- style.css: estilos da interface
-- app.js: lógica e interações do calendário
+- style.css: estilos e animações da interface
+- app.js: calendário, eventos e opções de recorrência
 - aca-insignia.jpg: insígnia institucional
 - manifest.webmanifest e sw.js: instalação como atalho e suporte offline
+
+RECORRÊNCIA
+Eventos podem se repetir diariamente, semanalmente, a cada 15 dias, mensalmente, anualmente ou em intervalo personalizado. Selecione até quando a série deve se repetir. Cada ocorrência mantém a duração do evento; alertas de prioridade continuam selecionáveis por data.
 
 PUBLICAÇÃO
 O site é publicado pelo GitHub Pages a partir da branch main. Mantenha estes arquivos juntos na raiz do repositório. Endereço público:

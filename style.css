@@ -344,6 +344,11 @@ button {
 }
 .backdrop.open {
     display:flex;
+    animation:backdrop-in .22s ease both;
+}
+.backdrop.closing {
+    animation:backdrop-out .18s ease both;
+    pointer-events:none;
 }
 .modal {
     background:white;
@@ -351,7 +356,10 @@ button {
     width:min(100%,560px);
     box-shadow:0 28px 90px #1118273d;
     overflow:hidden;
-    animation:rise .18s ease;
+    animation:modal-in .28s cubic-bezier(.2,.8,.2,1) both;
+}
+.backdrop.closing .modal {
+    animation:modal-out .16s ease both;
 }
 .modal-head {
     padding:20px 24px 14px;
@@ -387,19 +395,34 @@ button {
     font-size:12px;
     padding:9px 12px;
     border-bottom:2px solid transparent;
+    transition:color .2s ease, border-color .2s ease, transform .2s ease;
+}
+.tab:hover {
+    transform:translateY(-1px);
 }
 .tab.active {
     color:var(--accent);
     border-color:var(--accent);
 }
 .panel {
-    display:none;
-    padding:18px 24px 22px;
-    max-height:68vh;
-    overflow:auto;
+    display:block;
+    padding:0 24px;
+    max-height:0;
+    opacity:0;
+    overflow:hidden;
+    transform:translateX(10px);
+    visibility:hidden;
+    pointer-events:none;
+    transition:opacity .22s ease, transform .26s ease, max-height .3s ease, padding .3s ease;
 }
 .panel.active {
-    display:block;
+    max-height:68vh;
+    padding:18px 24px 22px;
+    opacity:1;
+    overflow:auto;
+    transform:translateX(0);
+    visibility:visible;
+    pointer-events:auto;
 }
 .field {
     margin-bottom:14px;
@@ -410,6 +433,40 @@ button {
     font-weight:700;
     color:#656b76;
     margin-bottom:7px;
+}
+.select-control {
+    width:100%;
+    padding:11px 12px;
+    border:1px solid #e2e4e9;
+    border-radius:10px;
+    background:white;
+    color:var(--ink);
+}
+.recurrence-options {
+    margin-top:12px;
+    padding:12px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    background:color-mix(in srgb, var(--paper) 94%, var(--accent));
+    animation:soft-enter .2s ease both;
+}
+.recurrence-options[hidden], .recurrence-custom[hidden] {
+    display:none;
+}
+.recurrence-custom {
+    margin-bottom:4px;
+}
+.field-hint {
+    display:block;
+    margin-top:6px;
+    color:var(--muted);
+    font-size:10px;
+    line-height:1.5;
+}
+body.dark .select-control {
+    background:#191c1e;
+    border-color:#3a3e41;
+    color:#f0f1f2;
 }
 .field input,.field textarea {
     border:1px solid #e2e4e9;
@@ -1241,3 +1298,13 @@ body.dark .upcoming-date {
 body.dark .legend {
     color:#a3a8ac!important;
 }
+
+
+.event-chip { transition:transform .16s ease, filter .16s ease; }
+.event-chip:hover { transform:translateX(2px); filter:brightness(1.04); }
+@keyframes backdrop-in { from { opacity:0; } to { opacity:1; } }
+@keyframes backdrop-out { from { opacity:1; } to { opacity:0; } }
+@keyframes modal-in { from { opacity:0; transform:translateY(12px) scale(.985); } to { opacity:1; transform:translateY(0) scale(1); } }
+@keyframes modal-out { from { opacity:1; transform:translateY(0) scale(1); } to { opacity:0; transform:translateY(6px) scale(.99); } }
+@keyframes soft-enter { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:translateY(0); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; scroll-behavior:auto !important; } }

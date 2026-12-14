@@ -162,6 +162,40 @@
                     <textarea id="eventNotes" maxlength="300" placeholder="Outras informações para lembrar">
                     </textarea>
                 </div>
+                <div class="field recurrence-field">
+                    <label for="recurrence">Repetição do evento</label>
+                    <select id="recurrence" class="select-control">
+                        <option value="none">Não se repete</option>
+                        <option value="daily">Todos os dias</option>
+                        <option value="weekly">Toda semana</option>
+                        <option value="fortnightly">A cada 15 dias</option>
+                        <option value="monthly">Todo mês</option>
+                        <option value="yearly">Todo ano</option>
+                        <option value="custom">Intervalo personalizado</option>
+                    </select>
+                    <div class="recurrence-options" id="recurrenceOptions" hidden>
+                        <div class="row recurrence-custom" id="recurrenceCustom" hidden>
+                            <div class="field">
+                                <label for="recurrenceInterval">Repetir a cada</label>
+                                <input id="recurrenceInterval" type="number" min="1" max="365" value="1">
+                            </div>
+                            <div class="field">
+                                <label for="recurrenceUnit">Unidade</label>
+                                <select id="recurrenceUnit" class="select-control">
+                                    <option value="day">dia(s)</option>
+                                    <option value="week">semana(s)</option>
+                                    <option value="month">mês(es)</option>
+                                    <option value="year">ano(s)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="field">
+                            <label for="recurrenceUntil">Repetir até *</label>
+                            <input id="recurrenceUntil" type="date">
+                            <small class="field-hint">A duração de cada ocorrência segue o intervalo entre início e término do evento.</small>
+                        </div>
+                    </div>
+                </div>
                 <div class="field">
                     <span class="field-label">Capa do evento · proporção 16:9</span>
                     <div class="cover-preview" id="coverPreview">Prévia da capa 16:9</div>
