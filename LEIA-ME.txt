@@ -1,0 +1,12 @@
+A.C.A. | AGENDA INSTITUCIONAL
+
+ARQUIVOS DO SITE
+- index.html: aplicacao responsiva
+- aca-insignia.jpg: insígnia da A.C.A.
+- manifest.webmanifest e sw.js: instalacao como atalho e uso offline
+
+PUBLICACAO
+Envie todo o conteudo desta pasta para a raiz de um repositorio GitHub publico. O workflow em .github/workflows/pages.yml publica automaticamente a branch main no GitHub Pages. Ative Pages para usar GitHub Actions se o repositorio pedir. HTTPS habilita instalacao e funcionamento offline.
+
+DADOS
+Registros e capas ficam no localStorage do navegador/dispositivo que acessa o endereco. Nao existe banco remoto nem sincronizacao entre pessoas ou aparelhos. Cada dispositivo mantem seu proprio armazenamento; limpar os dados do navegador remove os registros locais.

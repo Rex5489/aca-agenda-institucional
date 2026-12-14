@@ -1,0 +1,11 @@
+{
+  "name": "A.C.A. — Agenda Institucional",
+  "short_name": "A.C.A.",
+  "description": "Calendário institucional da A.C.A.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08090a",
+  "theme_color": "#08090a",
+  "icons": [{"src": "./aca-insignia.jpg", "sizes": "any", "type": "image/jpeg", "purpose": "any maskable"}]
+}
