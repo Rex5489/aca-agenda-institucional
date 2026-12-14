@@ -1,12 +1,14 @@
 A.C.A. | AGENDA INSTITUCIONAL
 
 ARQUIVOS DO SITE
-- index.html: aplicacao responsiva
-- aca-insignia.jpg: insígnia da A.C.A.
-- manifest.webmanifest e sw.js: instalacao como atalho e uso offline
+- index.html: estrutura da aplicação e recursos da agenda
+- style.css: estilos da interface
+- aca-insignia.jpg: insígnia institucional
+- manifest.webmanifest e sw.js: instalação como atalho e suporte offline
 
-PUBLICACAO
-Envie todo o conteudo desta pasta para a raiz de um repositorio GitHub publico. O workflow em .github/workflows/pages.yml publica automaticamente a branch main no GitHub Pages. Ative Pages para usar GitHub Actions se o repositorio pedir. HTTPS habilita instalacao e funcionamento offline.
+PUBLICAÇÃO
+O site é publicado pelo GitHub Pages a partir da branch main. Mantenha estes arquivos juntos na raiz do repositório. O endereço público é:
+https://rex5489.github.io/aca-agenda-institucional/
 
 DADOS
-Registros e capas ficam no localStorage do navegador/dispositivo que acessa o endereco. Nao existe banco remoto nem sincronizacao entre pessoas ou aparelhos. Cada dispositivo mantem seu proprio armazenamento; limpar os dados do navegador remove os registros locais.
+Registros e capas ficam no armazenamento local do navegador/dispositivo que acessa o endereço. Não existe banco remoto nem sincronização entre pessoas ou aparelhos. Limpar os dados do navegador remove os registros locais.
