@@ -1,13 +1,14 @@
 A.C.A. | AGENDA INSTITUCIONAL
 
 ARQUIVOS DO SITE
-- index.html: estrutura da aplicação e recursos da agenda
+- index.html: estrutura da aplicação
 - style.css: estilos da interface
+- app.js: lógica e interações do calendário
 - aca-insignia.jpg: insígnia institucional
 - manifest.webmanifest e sw.js: instalação como atalho e suporte offline
 
 PUBLICAÇÃO
-O site é publicado pelo GitHub Pages a partir da branch main. Mantenha estes arquivos juntos na raiz do repositório. O endereço público é:
+O site é publicado pelo GitHub Pages a partir da branch main. Mantenha estes arquivos juntos na raiz do repositório. Endereço público:
 https://rex5489.github.io/aca-agenda-institucional/
 
 DADOS
