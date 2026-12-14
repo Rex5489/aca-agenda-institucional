@@ -9,7 +9,7 @@
         <link rel="manifest" href="manifest.webmanifest">
         <link rel="apple-touch-icon" href="aca-insignia.jpg">
         <title>A.C.A. — Agenda Institucional</title>
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="style.css?v=5">
     </head>
     <body class="dark">
         <div class="shell">
@@ -99,7 +99,7 @@
         </div>
         <div class="tabs">
             <button class="tab active" data-tab="info">Informações</button>
-            <button class="tab" data-tab="settings">Parâmetros</button>
+            <button class="tab" data-tab="settings">Configurações</button>
         </div>
         <form id="eventForm">
             <section class="panel active" id="infoPanel">
@@ -152,16 +152,7 @@
             </section>
             <section class="panel" id="settingsPanel">
                 <input type="hidden" id="eventId">
-                <div class="field">
-                    <label for="eventGroup">Agrupamento <span style="font-weight:400;color:#989da6">(opcional)</span>
-                    </label>
-                    <input id="eventGroup" maxlength="40" placeholder="Ex.: Projeto Aurora">
-                </div>
-                <div class="field">
-                    <label for="eventNotes">Notas adicionais</label>
-                    <textarea id="eventNotes" maxlength="300" placeholder="Outras informações para lembrar">
-                    </textarea>
-                </div>
+                <div class="recurrence-intro"><b>Recorrência</b><small>Configure a frequência e o último dia da série.</small></div>
                 <div class="field recurrence-field">
                     <label for="recurrence">Repetição do evento</label>
                     <select id="recurrence" class="select-control">
@@ -196,6 +187,17 @@
                         </div>
                     </div>
                 </div>
+                <div class="field">
+                    <label for="eventGroup">Agrupamento <span style="font-weight:400;color:#989da6">(opcional)</span>
+                    </label>
+                    <input id="eventGroup" maxlength="40" placeholder="Ex.: Projeto Aurora">
+                </div>
+                <div class="field">
+                    <label for="eventNotes">Notas adicionais</label>
+                    <textarea id="eventNotes" maxlength="300" placeholder="Outras informações para lembrar">
+                    </textarea>
+                </div>
+                
                 <div class="field">
                     <span class="field-label">Capa do evento · proporção 16:9</span>
                     <div class="cover-preview" id="coverPreview">Prévia da capa 16:9</div>
@@ -276,6 +278,6 @@
         </div>
         <div class="toast" id="toast">
         </div>
-                <script src="app.js"></script>
+                <script src="app.js?v=5"></script>
     </body>
     </html>

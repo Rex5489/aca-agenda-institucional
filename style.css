@@ -1308,3 +1308,9 @@ body.dark .legend {
 @keyframes modal-out { from { opacity:1; transform:translateY(0) scale(1); } to { opacity:0; transform:translateY(6px) scale(.99); } }
 @keyframes soft-enter { from { opacity:0; transform:translateY(5px); } to { opacity:1; transform:translateY(0); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration:.01ms !important; transition-duration:.01ms !important; scroll-behavior:auto !important; } }
+
+.recurrence-intro { display:flex; flex-direction:column; gap:4px; margin:0 0 12px; padding:12px 14px; border-left:3px solid var(--accent); border-radius:0 10px 10px 0; background:color-mix(in srgb, var(--accent) 9%, var(--paper)); }
+.recurrence-intro b { font-size:13px; }
+.recurrence-intro small { color:var(--muted); font-size:11px; }
+.recurrence-field { padding:12px; margin-bottom:16px; border:1px solid var(--line); border-radius:12px; background:color-mix(in srgb, var(--paper) 96%, var(--accent)); }
+.recurrence-field > label { font-size:12px; color:var(--ink); }

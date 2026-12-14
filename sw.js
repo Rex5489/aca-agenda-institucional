@@ -1,5 +1,5 @@
-const CACHE = "aca-agenda-v4";
-const ASSETS = ["./", "./index.html", "./style.css", "./app.js", "./aca-insignia.jpg", "./manifest.webmanifest"];
+const CACHE = "aca-agenda-v5";
+const ASSETS = ["./", "./index.html", "./style.css?v=5", "./app.js?v=5", "./aca-insignia.jpg", "./manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
     event.waitUntil(
